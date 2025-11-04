@@ -64,7 +64,7 @@ const Hobbies = () => {
   ];
 
   return (
-    <div className="min-h-screen py-20" data-testid="hobbies-page">
+    <div className="min-h-screen py-20 animated-background" data-testid="hobbies-page">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Header */}
         <div className="text-center mb-16">
