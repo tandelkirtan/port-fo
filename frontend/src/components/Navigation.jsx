@@ -45,7 +45,7 @@ const Navigation = () => {
             className="text-2xl font-bold gradient-text"
             data-testid="nav-logo"
           >
-            Portfolio
+            KIRTANDEL
           </Link>
 
           {/* Desktop Navigation */}
