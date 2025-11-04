@@ -55,9 +55,10 @@ const Home = () => {
               <h1 className="text-5xl sm:text-6xl lg:text-7xl font-bold text-foreground" data-testid="home-name">
                 Kirtan Del
               </h1>
-              <div className="h-16">
+              <div className="h-16 flex items-center">
                 <p className="text-2xl sm:text-3xl gradient-text font-semibold" data-testid="home-role">
-                  {roles[currentRole]}
+                  {displayText}
+                  <span className="typing-cursor">|</span>
                 </p>
               </div>
             </div>
@@ -66,20 +67,6 @@ const Home = () => {
               Passionate about creating beautiful, functional, and user-centric digital experiences.
               I transform ideas into elegant solutions through code.
             </p>
-
-            <div className="flex flex-wrap gap-4">
-              <Link to="/projects">
-                <Button size="lg" className="rounded-full" data-testid="view-work-btn">
-                  View My Work
-                  <ArrowRight className="ml-2 h-5 w-5" />
-                </Button>
-              </Link>
-              <Link to="/contact">
-                <Button variant="outline" size="lg" className="rounded-full" data-testid="contact-me-btn">
-                  Contact Me
-                </Button>
-              </Link>
-            </div>
 
             {/* Social Links */}
             <div className="flex gap-4 pt-4">
@@ -124,12 +111,15 @@ const Home = () => {
           <div className="relative">
             <div className="floating">
               <div className="relative w-full max-w-md mx-auto">
-                <div className="absolute inset-0 bg-gradient-to-r from-blue-500 to-purple-500 rounded-full blur-3xl opacity-30"></div>
+                <div className="absolute inset-0 bg-gradient-to-r from-blue-500 to-purple-500 blur-3xl opacity-30"></div>
                 <img
-                  src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=800&h=800&fit=crop"
+                  src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=800&h=900&fit=crop"
                   alt="Kirtan Del"
                   data-testid="home-hero-image"
-                  className="relative rounded-full shadow-2xl w-full aspect-square object-cover border-4 border-primary/20"
+                  className="relative shadow-2xl w-full object-cover"
+                  style={{
+                    clipPath: 'polygon(50% 0%, 100% 25%, 100% 75%, 50% 100%, 0% 75%, 0% 25%)'
+                  }}
                 />
               </div>
             </div>
