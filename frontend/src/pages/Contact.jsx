@@ -195,7 +195,7 @@ const Contact = () => {
             {/* Social Links */}
             <div className="glass-effect rounded-2xl p-8" data-testid="social-links">
               <h2 className="text-2xl font-bold mb-6">Connect With Me</h2>
-              <div className="flex gap-4">
+              <div className="flex flex-wrap gap-4">
                 {socialLinks.map((social, index) => (
                   <a
                     key={index}
@@ -205,6 +205,7 @@ const Contact = () => {
                     data-testid={`social-link-${index}`}
                     className="p-4 bg-accent hover:bg-primary hover:text-primary-foreground rounded-xl transition-all card-hover"
                     aria-label={social.label}
+                    title={social.label}
                   >
                     {social.icon}
                   </a>
