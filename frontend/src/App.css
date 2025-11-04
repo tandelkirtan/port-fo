@@ -129,6 +129,59 @@ html {
   }
 }
 
+/* Animated background */
+.animated-background {
+  position: relative;
+  overflow: hidden;
+}
+
+.animated-background::before {
+  content: '';
+  position: absolute;
+  top: -50%;
+  left: -50%;
+  width: 200%;
+  height: 200%;
+  background: linear-gradient(
+    45deg,
+    rgba(59, 130, 246, 0.1) 0%,
+    rgba(139, 92, 246, 0.1) 25%,
+    rgba(236, 72, 153, 0.1) 50%,
+    rgba(139, 92, 246, 0.1) 75%,
+    rgba(59, 130, 246, 0.1) 100%
+  );
+  animation: gradientMove 15s ease infinite;
+  z-index: 0;
+}
+
+.dark .animated-background::before {
+  background: linear-gradient(
+    45deg,
+    rgba(30, 58, 138, 0.15) 0%,
+    rgba(88, 28, 135, 0.15) 25%,
+    rgba(131, 24, 67, 0.15) 50%,
+    rgba(88, 28, 135, 0.15) 75%,
+    rgba(30, 58, 138, 0.15) 100%
+  );
+}
+
+.animated-background > * {
+  position: relative;
+  z-index: 1;
+}
+
+@keyframes gradientMove {
+  0% {
+    transform: translate(0, 0) rotate(0deg);
+  }
+  50% {
+    transform: translate(-25%, -25%) rotate(180deg);
+  }
+  100% {
+    transform: translate(0, 0) rotate(360deg);
+  }
+}
+
 /* Button styles */
 .btn-primary {
   background: linear-gradient(135deg, #3b82f6, #8b5cf6);
