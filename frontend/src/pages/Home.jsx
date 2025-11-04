@@ -5,20 +5,42 @@ import { Button } from '@/components/ui/button';
 
 const Home = () => {
   const [mounted, setMounted] = useState(false);
+  const [displayText, setDisplayText] = useState('');
+  const [roleIndex, setRoleIndex] = useState(0);
+  const [isDeleting, setIsDeleting] = useState(false);
+  const [typingSpeed, setTypingSpeed] = useState(150);
+
+  const roles = ['Full Stack Developer', 'UI/UX Enthusiast', 'Problem Solver', 'Tech Explorer'];
 
   useEffect(() => {
     setMounted(true);
   }, []);
 
-  const roles = ['Full Stack Developer', 'UI/UX Enthusiast', 'Problem Solver', 'Tech Explorer'];
-  const [currentRole, setCurrentRole] = useState(0);
-
   useEffect(() => {
-    const interval = setInterval(() => {
-      setCurrentRole((prev) => (prev + 1) % roles.length);
-    }, 3000);
-    return () => clearInterval(interval);
-  }, []);
+    const handleTyping = () => {
+      const currentRole = roles[roleIndex];
+      
+      if (!isDeleting) {
+        if (displayText.length < currentRole.length) {
+          setDisplayText(currentRole.substring(0, displayText.length + 1));
+          setTypingSpeed(150);
+        } else {
+          setTimeout(() => setIsDeleting(true), 2000);
+        }
+      } else {
+        if (displayText.length > 0) {
+          setDisplayText(currentRole.substring(0, displayText.length - 1));
+          setTypingSpeed(100);
+        } else {
+          setIsDeleting(false);
+          setRoleIndex((prevIndex) => (prevIndex + 1) % roles.length);
+        }
+      }
+    };
+
+    const timer = setTimeout(handleTyping, typingSpeed);
+    return () => clearTimeout(timer);
+  }, [displayText, isDeleting, roleIndex, typingSpeed]);
 
   return (
     <div className="min-h-screen hero-gradient animated-background" data-testid="home-page">
