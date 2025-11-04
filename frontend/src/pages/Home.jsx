@@ -21,7 +21,7 @@ const Home = () => {
   }, []);
 
   return (
-    <div className="min-h-screen hero-gradient" data-testid="home-page">
+    <div className="min-h-screen hero-gradient animated-background" data-testid="home-page">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-32 pb-16">
         <div className="grid md:grid-cols-2 gap-12 items-center">
           {/* Left Content */}
@@ -31,7 +31,7 @@ const Home = () => {
                 Hi there! I'm
               </p>
               <h1 className="text-5xl sm:text-6xl lg:text-7xl font-bold text-foreground" data-testid="home-name">
-                John Doe
+                Kirtan Del
               </h1>
               <div className="h-16">
                 <p className="text-2xl sm:text-3xl gradient-text font-semibold" data-testid="home-role">
@@ -104,33 +104,13 @@ const Home = () => {
               <div className="relative w-full max-w-md mx-auto">
                 <div className="absolute inset-0 bg-gradient-to-r from-blue-500 to-purple-500 rounded-full blur-3xl opacity-30"></div>
                 <img
-                  src="https://images.unsplash.com/photo-1566915896913-549d796d2166?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDQ2NDN8MHwxfHNlYXJjaHwzfHxkZXZlbG9wZXIlMjB3b3Jrc3BhY2V8ZW58MHx8fHwxNzYyMjQwMDI5fDA&ixlib=rb-4.1.0&q=85"
-                  alt="Developer Workspace"
+                  src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=800&h=800&fit=crop"
+                  alt="Kirtan Del"
                   data-testid="home-hero-image"
-                  className="relative rounded-2xl shadow-2xl w-full"
+                  className="relative rounded-full shadow-2xl w-full aspect-square object-cover border-4 border-primary/20"
                 />
               </div>
             </div>
-          </div>
-        </div>
-
-        {/* Quick Stats */}
-        <div className="grid grid-cols-2 md:grid-cols-4 gap-6 mt-20">
-          <div className="glass-effect rounded-2xl p-6 text-center card-hover" data-testid="stat-experience">
-            <h3 className="text-4xl font-bold gradient-text">5+</h3>
-            <p className="text-muted-foreground mt-2">Years Experience</p>
-          </div>
-          <div className="glass-effect rounded-2xl p-6 text-center card-hover" data-testid="stat-projects">
-            <h3 className="text-4xl font-bold gradient-text">50+</h3>
-            <p className="text-muted-foreground mt-2">Projects Completed</p>
-          </div>
-          <div className="glass-effect rounded-2xl p-6 text-center card-hover" data-testid="stat-clients">
-            <h3 className="text-4xl font-bold gradient-text">30+</h3>
-            <p className="text-muted-foreground mt-2">Happy Clients</p>
-          </div>
-          <div className="glass-effect rounded-2xl p-6 text-center card-hover" data-testid="stat-awards">
-            <h3 className="text-4xl font-bold gradient-text">10+</h3>
-            <p className="text-muted-foreground mt-2">Awards Won</p>
           </div>
         </div>
       </div>
