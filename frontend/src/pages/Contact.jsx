@@ -60,9 +60,11 @@ const Contact = () => {
   ];
 
   const socialLinks = [
+    { icon: <Instagram className="h-5 w-5" />, url: 'https://instagram.com', label: 'Instagram' },
+    { icon: <MessageCircle className="h-5 w-5" />, url: 'https://wa.me/15551234567', label: 'WhatsApp' },
     { icon: <Github className="h-5 w-5" />, url: 'https://github.com', label: 'GitHub' },
-    { icon: <Linkedin className="h-5 w-5" />, url: 'https://linkedin.com', label: 'LinkedIn' },
-    { icon: <Twitter className="h-5 w-5" />, url: 'https://twitter.com', label: 'Twitter' }
+    { icon: <Mail className="h-5 w-5" />, url: 'mailto:john.doe@example.com', label: 'Email' },
+    { icon: <Linkedin className="h-5 w-5" />, url: 'https://linkedin.com', label: 'LinkedIn' }
   ];
 
   return (
