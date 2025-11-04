@@ -1,5 +1,6 @@
-import { User, Heart, Target, Zap, Briefcase, Calendar, GraduationCap, Award, BookOpen, Code, Database, Cloud, Smartphone, GitBranch } from 'lucide-react';
+import { User, Heart, Target, Zap, Briefcase, Calendar, GraduationCap, Award, BookOpen, Code, Database, Cloud, Smartphone, GitBranch, FileText } from 'lucide-react';
 import { Tabs, TabsContent, TabsList, TabsTrigger } from '@/components/ui/tabs';
+import { Button } from '@/components/ui/button';
 
 const About = () => {
   const values = [
