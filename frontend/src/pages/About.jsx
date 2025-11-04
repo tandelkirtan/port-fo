@@ -498,7 +498,7 @@ const About = () => {
         </div>
 
         {/* Fun Facts */}
-        <div className="glass-effect rounded-2xl p-8" data-testid="fun-facts">
+        <div className="glass-effect rounded-2xl p-8 mb-20" data-testid="fun-facts">
           <h2 className="text-3xl font-bold mb-6 text-center">
             Fun <span className="gradient-text">Facts</span>
           </h2>
@@ -520,6 +520,26 @@ const About = () => {
               <p>My first program was a calculator built in Python at age 14</p>
             </div>
           </div>
+        </div>
+
+        {/* Resume Download */}
+        <div className="glass-effect rounded-2xl p-8 text-center" data-testid="resume-download">
+          <h2 className="text-3xl font-bold mb-4">
+            Want to know more?
+          </h2>
+          <p className="text-muted-foreground mb-6">
+            Download my resume to get a comprehensive overview of my experience, skills, and achievements.
+          </p>
+          <a
+            href="/dummy-resume.pdf"
+            download="Kirtan_Del_Resume.pdf"
+            data-testid="download-resume-btn"
+          >
+            <Button size="lg" className="rounded-full">
+              <FileText className="mr-2 h-5 w-5" />
+              Download Resume
+            </Button>
+          </a>
         </div>
       </div>
     </div>
